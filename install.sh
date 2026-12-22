@@ -86,10 +86,13 @@ declare -A PLUGINS=(
   ["auto-pairs"]="https://github.com/jiangmiao/auto-pairs.git"
   ["vim-commentary"]="https://github.com/tpope/vim-commentary.git"
   ["vim-polyglot"]="https://github.com/sheerun/vim-polyglot.git"
+  ["java-syntax.vim"]="https://github.com/uiiaoo/java-syntax.vim.git"
   ["vim-lsp"]="https://github.com/prabirshrestha/vim-lsp.git"
   ["vim-lsp-settings"]="https://github.com/mattn/vim-lsp-settings.git"
   ["asyncomplete.vim"]="https://github.com/prabirshrestha/asyncomplete.vim.git"
   ["asyncomplete-lsp.vim"]="https://github.com/prabirshrestha/asyncomplete-lsp.vim.git"
+  ["asyncomplete-buffer.vim"]="https://github.com/prabirshrestha/asyncomplete-buffer.vim.git"
+  ["asyncomplete-file.vim"]="https://github.com/prabirshrestha/asyncomplete-file.vim.git"
 )
 
 for plugin in "${!PLUGINS[@]}"; do
